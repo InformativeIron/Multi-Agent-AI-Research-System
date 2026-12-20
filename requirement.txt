@@ -1,0 +1,28 @@
+# === Core LangChain / LCEL stack ===
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-community>=0.3.5
+langchain-openai>=1.0.0
+langgraph>=0.2.53          # ReAct agents / agent orchestration
+openai>=1.50.0
+
+# === Tool 1: Tavily Web Search ===
+tavily-python>=0.5.0
+langchain-tavily>=0.2.0    # Official LangChain Tavily integration (recommended)[reference:2]
+
+# === Tool 2: BeautifulSoup Web Scraping ===
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+lxml>=5.3.0
+
+# === Environment & Validation ===
+python-dotenv>=1.0.1
+pydantic>=2.9.2
+
+# === Token counting / debugging (optional but useful) ===
+tiktoken>=0.8.0
+langsmith>=0.1.147         # Optional tracing for multi-agent workflows[reference:3]
+
+# === UI / Console (optional) ===
+streamlit>=1.38.0          # Only if you want a web UI
+rich>=13.0.0               # Optional pretty terminal output
